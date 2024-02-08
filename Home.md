@@ -3,7 +3,7 @@
 ## Navigatie
 
 
-## DOD
+## DoD
 - [x] Je hebt je visitekaartje gemaakt met Node
 - [x] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
 - [x] Je kaartje is gepubliceerd via cyclic.sh
